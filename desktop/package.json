@@ -4,7 +4,7 @@
   "version": "0.48.0",
   "description": "ARK: Primal World — jeu de combat d'orbes avec des dinosaures (version de bureau)",
   "author": "poiscail",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "private": true,
   "main": "main.js",
   "scripts": {
