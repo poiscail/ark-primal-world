@@ -1,4 +1,6 @@
-# ARK: Primal World
+<img src="logo.png" alt="" width="96">
+
+# Primal Orbs
 
 Jeu de combat à orbes inspiré de Dokkan Battle, avec des dinosaures. Application **Windows (.exe)**, **100 % hors ligne** : aucun compte, aucun serveur.
 

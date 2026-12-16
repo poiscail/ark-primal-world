@@ -44,7 +44,7 @@ function createWindow() {
   if (opt.borderless) { try { bl = screen.getDisplayNearestPoint({ x: st.x || 0, y: st.y || 0 }).bounds } catch (e) { bl = null } }
   win = new BrowserWindow({
     width: bl ? bl.width : st.w || 1280, height: bl ? bl.height : st.h || 800, x: bl ? bl.x : st.x, y: bl ? bl.y : st.y, minWidth: 1024, minHeight: 640, frame: !bl,
-    backgroundColor: "#04060d", title: "ARK: Primal World", show: false, autoHideMenuBar: true,
+    backgroundColor: "#04060d", title: "Primal Orbs", show: false, autoHideMenuBar: true,
     icon: path.join(__dirname, "build", "icon.ico"),
     webPreferences: { preload: path.join(__dirname, "preload.js"), contextIsolation: true, sandbox: true, spellcheck: false, backgroundThrottling: !BG_RUN,
       devTools: !app.isPackaged || process.env.ARK_DEVTOOLS === "1" }
